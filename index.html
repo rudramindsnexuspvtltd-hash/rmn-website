@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Compliance Services & Governance Solutions | Rudra Minds Nexus Pvt. Ltd.</title>
+  <meta name="description" content="Rudra Minds Nexus Private Limited provides professional compliance services, governance solutions, and audit support for organisations requiring statutory adherence and risk management.">
+  <meta name="keywords" content="compliance services, labour law compliance, EPFO compliance, ESIC compliance, Gujarat compliance, statutory compliance, audit services, governance solutions, contractor compliance, consultant connect, company audit">
+  <meta name="author" content="Rudra Minds Nexus Private Limited">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Compliance Services & Governance Solutions | Rudra Minds Nexus">
+  <meta property="og:description" content="Professional compliance services, governance solutions, and audit support for organisations across India. Gujarat labour law expertise, EPFO/ESIC compliance.">
+  <meta property="og:url" content="https://rudramindsnexus.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- SCROLL PROGRESS INDICATOR -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="nav-container">
+
+      <div class="logo">
+        <a href="index.html"><img src="images/logo.svg" alt="RudraMinds NEXUS - Compliance Services & Governance Solutions"></a>
+      </div>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="industries.html">Industries</a>
+        <a href="news.html">News Wall</a>
+        <a href="about.html">About RMN</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <!-- Company Profile Button -->
+      <button class="company-profile-btn" id="companyProfileBtn" aria-label="Company Profile">
+        <i class="fas fa-building"></i>
+      </button>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Company Profile Modal -->
+  <div id="companyProfileModal" class="company-modal">
+    <div class="company-modal-overlay"></div>
+    <div class="company-modal-content">
+      <button class="company-modal-close" id="closeCompanyModal">&times;</button>
+      
+      <div class="company-modal-header">
+        <div class="company-icon">
+          <i class="fas fa-building"></i>
+        </div>
+        <h2>Company Profile</h2>
+      </div>
+
+      <div class="company-modal-body">
+        <div class="company-info-section">
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="info-content">
+              <h3>Company Name</h3>
+              <p><strong>Rudra Minds Nexus Private Limited</strong></p>
+              <p class="info-subtitle">Professional Compliance & Governance Solutions</p>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Office Address</h3>
+              <p>F-16 Silver Plaza<br>
+              Navjeevan Mill Compound<br>
+              Kalol, Gandhinagar<br>
+              Gujarat 382721, India</p>
+              <a href="https://share.google/lSqSIyovqh2aZfaeb" target="_blank" rel="noopener noreferrer" class="map-link-btn">
+                <i class="fas fa-directions"></i> Get Directions
+              </a>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Phone</h3>
+              <a href="tel:+918128787074" class="contact-link-btn">+91 81287 87074</a>
+              <p class="info-subtitle">Mon-Fri: 9:30 AM – 6:00 PM IST<br>Sat: 10:00 AM – 2:00 PM IST</p>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="info-content">
+              <h3>Email</h3>
+              <a href="mailto:business@rudramindsnexus.com" class="contact-link-btn">business@rudramindsnexus.com</a>
+              <p class="info-subtitle">Response within 24-48 business hours</p>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Business Scope</h3>
+              <p>Gujarat-based compliance services firm specializing in statutory adherence, governance solutions, and audit readiness frameworks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Welcome Popup Modal -->
+  <div id="welcomeModal" class="welcome-modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container">
+      <button class="modal-close" onclick="closeWelcomeModal()">&times;</button>
+      
+      <!-- Popup 1: Risk & Compliance -->
+      <div class="modal-content active" data-popup="1">
+        <div class="modal-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3 class="modal-headline">Facing payroll delays, contractor compliance gaps, or statutory penalties?</h3>
+        <p class="modal-text">Talk to RMN for structured labour law and payroll compliance support.</p>
+        <a href="contact.html" class="modal-button">Book Consultation</a>
+      </div>
+
+      <!-- Popup 2: Premium Authority -->
+      <div class="modal-content" data-popup="2">
+        <div class="modal-icon">
+          <i class="fas fa-award"></i>
+        </div>
+        <h3 class="modal-headline">Payroll and statutory compliance should never be a risk.</h3>
+        <p class="modal-text">Partner with RMN for disciplined execution and audit-ready processes.</p>
+        <a href="contact.html" class="modal-button">Request Consultation</a>
+      </div>
+
+      <!-- Popup 3: Enterprise Governance -->
+      <div class="modal-content" data-popup="3">
+        <div class="modal-icon">
+          <i class="fas fa-clipboard-check"></i>
+        </div>
+        <h3 class="modal-headline">Strengthen your compliance framework before audits and inspections.</h3>
+        <p class="modal-text">RMN provides advisory-led labour law governance and controlled payroll execution for growing organisations.</p>
+        <a href="contact.html" class="modal-button">Schedule Discussion</a>
+      </div>
+
+      <div class="modal-dots">
+        <span class="dot active" data-dot="1"></span>
+        <span class="dot" data-dot="2"></span>
+        <span class="dot" data-dot="3"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h2 class="hero-title">Professional Compliance & Governance Solutions</h2>
+        <p class="hero-subtitle">Supporting statutory adherence, governance frameworks, and audit readiness through structured compliance solutions for organisations across India.</p>
+        <div class="hero-buttons">
+          <a href="contact.html" class="btn-primary">Get Compliance Support</a>
+          <a href="#services" class="btn-secondary">Explore Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT RMN -->
+  <section class="section">
+    <div class="container">
+      <h3>About Rudra Minds Nexus</h3>
+      <p class="section-intro section-intro-wide"><strong>Gujarat-based Compliance Partner</strong> - Rudra Minds Nexus (RMN) is a professional compliance services firm providing structured governance solutions, statutory compliance support, and audit readiness frameworks for organisations across India. With deep expertise in Gujarat labour law, we specialise in EPFO/ESIC regulations, statutory wage compliance, and factory act adherence.</p>
+
+      <div class="services-grid">
+        <div class="card">
+          <h4><i class="fas fa-check-circle"></i> Gujarat Labour Law Expertise</h4>
+          <p>Deep knowledge of Gujarat-specific compliance requirements, state labour rules, and multi-jurisdictional regulatory framework</p>
+        </div>
+        <div class="card">
+          <h4><i class="fas fa-file-invoice"></i> EPFO/ESIC Compliance</h4>
+          <p>Professional support for registration, compliance filing, and statutory adherence across employee provident and health insurance schemes</p>
+        </div>
+        <div class="card">
+          <h4><i class="fas fa-shield-alt"></i> Governance & Audit Ready</h4>
+          <p>Structured frameworks supporting audit readiness, governance discipline, and statutory compliance across multiple jurisdictions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE CATEGORIES -->
+  <section class="section light-bg" id="services">
+    <div class="container">
+      <h3>Core Service Offerings</h3>
+      <p class="section-intro">RMN provides four primary service categories designed to address distinct compliance and governance requirements across different client segments:</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h4><i class="fas fa-wallet"></i> Payroll Services</h4>
+          <p>Professional payroll processing with statutory compliance integration. Accurate computation, timely disbursement, and complete audit trails for organisations requiring reliable payroll execution and documentation discipline.</p>
+        </div>
+
+        <div class="card">
+          <h4><i class="fas fa-user-tie"></i> Contractor Connect</h4>
+          <p>Compliance validation and verification services for organisations engaging contractors. Independent review and validation of contractor compliance practices, helping organisations assess statutory adherence without assuming employment responsibilities.</p>
+        </div>
+
+        <div class="card">
+          <h4><i class="fas fa-handshake"></i> Consultant Connect</h4>
+          <p>Professional collaboration with consultants and advisory firms requiring compliance execution support. RMN serves as an independent compliance partner enabling consultants to deliver structured solutions while we handle operational execution and documentation.</p>
+        </div>
+
+        <div class="card">
+          <h4><i class="fas fa-clipboard-check"></i> Company Compliance Audit</h4>
+          <p>Independent compliance audits and risk assessments for organisations. Identify gaps in statutory adherence, document areas of exposure, and provide actionable recommendations for strengthening compliance frameworks and governance practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE PROPOSITION -->
+  <section class="section">
+    <div class="container">
+      <h3>Why Choose RMN</h3>
+
+      <div class="grid-2">
+        <div class="card">
+          <h4><i class="fas fa-graduation-cap"></i> Specialised Expertise</h4>
+          <p>Deep knowledge of statutory requirements, regulatory frameworks, and compliance implementation practices across multiple jurisdictions in India with focused specialisation in compliance services.</p>
+        </div>
+
+        <div class="card">
+          <h4><i class="fas fa-cogs"></i> Structured Approach</h4>
+          <p>Implemented structured processes, documented procedures, and defined control mechanisms ensuring consistency, accuracy, and audit readiness with standardised workflows and documentation protocols.</p>
+        </div>
+
+        <div class="card">
+          <h4><i class="fas fa-balance-scale"></i> Independent Position</h4>
+          <p>Maintain complete independence in all engagements with no conflicting business interests. Operate solely as compliance services provider ensuring objective assessments and unbiased recommendations.</p>
+        </div>
+
+        <div class="card">
+          <h4><i class="fas fa-check-circle"></i> Audit Ready</h4>
+          <p>Services designed with audit and regulatory review in mind. Comprehensive documentation, control trails, and evidence of compliance activities enabling demonstration of adherence during inspections.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LABOUR LAW & COMPLIANCE UPDATES -->
+  <section class="section">
+    <div class="container">
+      <h3>Compliance Updates & Resources</h3>
+      <p class="section-intro">RMN tracks regulatory developments, statutory notifications, and compliance-related updates relevant to organisations operating in India covering labour law amendments, regulatory circulars, and compliance advisories.</p>
+      <p class="text-center mt-40">
+        <a href="news.html" class="btn-primary inline-block">View Latest Updates</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-section-padding text-center">
+        <h2 class="cta-title-large">Ready to Strengthen Your Compliance Framework?</h2>
+        <p class="cta-text">Get professional compliance assessment, audit services, or ongoing compliance management from RMN's experienced team.</p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn-primary">Schedule Consultation</a>
+          <a href="services.html" class="btn-secondary btn-secondary-outline">View Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Rudra Minds Nexus Pvt. Ltd.</h4>
+        <p><strong>Gujarat-Based Compliance Services</strong></p>
+        <p>Location: Kalol, Gandhinagar, Gujarat</p>
+        <p class="footer-disclaimer">RMN provides compliance services with specialization in Gujarat labour law, EPFO/ESIC compliance, minimum wages, and factories act. We do not provide manpower, staffing, or recruitment services, and are not an employer or contractor.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="news.html">News Wall</a></li>
+          <li><a href="about.html">About RMN</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-use.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Rudra Minds Nexus Private Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll Progress Indicator
+    function updateScrollProgress() {
+      const scrollProgress = document.getElementById('scrollProgress');
+      if (!scrollProgress) return;
+
+      const scrollTop = window.scrollY;
+      const docHeight = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+      const scrollPercent = Math.min((scrollTop / docHeight) * 100, 100);
+      scrollProgress.style.width = scrollPercent + '%';
+    }
+
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      updateScrollProgress();
+    } else {
+      document.addEventListener('DOMContentLoaded', updateScrollProgress);
+    }
+
+    window.addEventListener('scroll', updateScrollProgress);
+    window.addEventListener('resize', updateScrollProgress);
+
+    // Page Transition Animation
+    document.addEventListener('DOMContentLoaded', function() {
+      // Fade in on page load
+      document.body.style.opacity = '0';
+      setTimeout(() => {
+        document.body.style.transition = 'opacity 0.5s ease';
+        document.body.style.opacity = '1';
+      }, 50);
+
+      // Add click animation to all navigation links
+      const navLinks = document.querySelectorAll('a[href]:not([href^="#"])');
+      
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          // Skip if link is the current page
+          if (this.getAttribute('href') === window.location.pathname.split('/').pop() || 
+              (window.location.pathname.endsWith('/') && this.getAttribute('href') === 'index.html')) {
+            e.preventDefault();
+            return;
+          }
+          
+          // Add click ripple effect
+          this.classList.add('clicked');
+          
+          // Trigger page transition out
+          const href = this.getAttribute('href');
+          setTimeout(() => {
+            document.body.classList.add('page-transitioning');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 300);
+          }, 0);
+        });
+      });
+
+      // Enhanced Intersection Observer for scroll animations
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+          if (entry.isIntersecting) {
+            // Add staggered delay for multiple cards
+            setTimeout(() => {
+              entry.target.classList.add('animate-in');
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+            }, index * 100);
+          }
+        });
+      }, observerOptions);
+
+      // Observe all cards and sections for scroll animations
+      document.querySelectorAll('.card, .section h3, .section-intro').forEach((el, index) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        el.style.transitionDelay = `${index * 0.05}s`;
+        observer.observe(el);
+      });
+
+      // Welcome Popup Logic (First-time visitors only)
+      const hasVisited = localStorage.getItem('rmn-visited');
+      
+      if (!hasVisited) {
+        const modal = document.getElementById('welcomeModal');
+        const contents = document.querySelectorAll('.modal-content');
+        const dots = document.querySelectorAll('.dot');
+        let currentPopup = 0;
+        let rotationInterval;
+
+        // Show modal after 3.5 second delay
+        setTimeout(() => {
+          modal.classList.add('show');
+          document.body.style.overflow = 'hidden';
+          
+          // Start rotating every 7 seconds
+          rotationInterval = setInterval(() => {
+            // Fade out current
+            contents[currentPopup].classList.remove('active');
+            dots[currentPopup].classList.remove('active');
+            
+            // Move to next (cycle through 3 popups)
+            currentPopup = (currentPopup + 1) % 3;
+            
+            // Fade in next
+            setTimeout(() => {
+              contents[currentPopup].classList.add('active');
+              dots[currentPopup].classList.add('active');
+            }, 600);
+          }, 7000);
+        }, 3500);
+
+        // Close modal function
+        window.closeWelcomeModal = function() {
+          modal.classList.remove('show');
+          document.body.style.overflow = '';
+          clearInterval(rotationInterval);
+          localStorage.setItem('rmn-visited', 'true');
+        };
+
+        // Close on backdrop click
+        document.querySelector('.modal-backdrop').addEventListener('click', closeWelcomeModal);
+        
+        // Close on ESC key
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape' && modal.classList.contains('show')) {
+            closeWelcomeModal();
+          }
+        });
+      }
+
+  // Company Profile Modal functionality
+  const companyBtn = document.getElementById('companyProfileBtn');
+  const companyModal = document.getElementById('companyProfileModal');
+  const companyClose = document.querySelector('.company-modal-close');
+  const companyOverlay = document.querySelector('.company-modal-overlay');
+
+  if (companyBtn && companyModal) {
+    // Open modal
+    companyBtn.addEventListener('click', function() {
+      companyModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+
+    // Close modal function
+    function closeCompanyModal() {
+      companyModal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Close on close button click
+    if (companyClose) {
+      companyClose.addEventListener('click', closeCompanyModal);
+    }
+
+    // Close on overlay click
+    if (companyOverlay) {
+      companyOverlay.addEventListener('click', closeCompanyModal);
+    }
+
+    // Close on ESC key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && companyModal.classList.contains('active')) {
+        closeCompanyModal();
+      }
+    });
+  }
+
+  </script>
+
+</body>
+<script src="menu.js"></script>
+</html>
