@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="alternate icon" href="images/logo.svg">
+  <link rel="apple-touch-icon" href="images/logo.svg">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://rudramindsnexus.com/news.html">
+  
+  <title>News | RudraMinds Nexus Compliance Updates</title>
+  <meta name="description" content="RMN Compliance News Wall covers Indian labour law updates, EPFO and ESIC notifications, and compliance news impacting organisations across India.">
+  <meta name="keywords" content="labour law updates 2026, EPFO news, ESIC updates, compliance news India, statutory notifications, regulatory updates, labour law amendments">
+  <meta name="author" content="Rudra Minds Nexus Private Limited">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RMN Compliance News Wall | Indian Labour Law Updates">
+  <meta property="og:description" content="Indian labour law updates, EPFO and ESIC notifications, and compliance news for organisations across India.">
+  <meta property="og:url" content="https://rudramindsnexus.com/news.html">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- RMN News Wall Welcome Modal -->
+  <div id="welcomeModal" class="rmn-modal">
+    <div class="rmn-modal-content">
+      <div class="modal-glow-effect"></div>
+      <div class="rmn-modal-header">
+        <div class="modal-icon">
+          <i class="fas fa-newspaper"></i>
+        </div>
+        <h1>Welcome to RMN News Wall</h1>
+        <p class="modal-subtitle">Your Trusted Source for Compliance Updates</p>
+      </div>
+      <div class="rmn-modal-body">
+        <div class="modal-info-card">
+          <i class="fas fa-info-circle"></i>
+          <div>
+            <h3>Stay Informed, Stay Compliant</h3>
+            <p>Access the latest Indian labour law updates, EPFO notifications, ESIC circulars, and regulatory compliance news.</p>
+          </div>
+        </div>
+        <div class="modal-warning-card">
+          <i class="fas fa-shield-alt"></i>
+          <div>
+            <h4>Important Notice</h4>
+            <p>All information presented is for reference purposes only. Always verify updates from official government sources before implementation.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rmn-modal-footer">
+        <button id="closeModal" class="modal-btn-primary">
+          <span>Continue to News Wall</span>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="nav-container">
+
+      <div class="logo">
+        <a href="index.html"><img src="images/logo.svg" alt="RudraMinds Nexus - Labour Law & Compliance Solutions"></a>
+      </div>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="industries.html">Industries</a>
+        <a href="news.html">News Wall</a>
+        <a href="about.html">About RMN</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="#" class="mobile-only" onclick="openCompanyModal(); return false;">Company Info</a>
+      </nav>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <!-- Company Profile Modal -->
+  <div id="companyProfileModal" class="company-modal">
+    <div class="company-modal-overlay"></div>
+    <div class="company-modal-content">
+      <button class="company-modal-close" id="closeCompanyModal">&times;</button>
+      
+      <div class="company-modal-header">
+        <div class="company-icon">
+          <i class="fas fa-building"></i>
+        </div>
+        <h2>Company Profile</h2>
+      </div>
+
+      <div class="company-modal-body">
+        <div class="company-info-section">
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="info-content">
+              <h3>Company Name</h3>
+              <p><strong>Rudra Minds Nexus Private Limited</strong></p>
+              <p class="info-subtitle">Professional Compliance & Governance Solutions</p>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Office Address</h3>
+              <p>F-16 Silver Plaza<br>
+              Navjeevan Mill Compound<br>
+              Kalol, Gandhinagar<br>
+              Gujarat 382721, India</p>
+              <a href="https://share.google/lSqSIyovqh2aZfaeb" target="_blank" rel="noopener noreferrer" class="map-link-btn">
+                <i class="fas fa-directions"></i> Get Directions
+              </a>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Phone</h3>
+              <a href="tel:+918128787074" class="contact-link-btn">+91 81287 87074</a>
+              <p class="info-subtitle">Mon-Fri: 9:30 AM – 6:00 PM IST<br>Sat: 10:00 AM – 2:00 PM IST</p>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="info-content">
+              <h3>Email</h3>
+              <a href="mailto:info@rudramindsnexus.com" class="contact-link-btn">info@rudramindsnexus.com</a>
+              <p class="info-subtitle">Response within 24-48 business hours</p>
+            </div>
+          </div>
+
+          <div class="company-info-item">
+            <div class="info-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Business Scope</h3>
+              <p>Compliance services firm specializing in statutory adherence, governance solutions, and audit readiness frameworks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- News Page Hero -->
+  <section class="hero news-hero">
+    <div class="container">
+      <h1 class="news-hero-title">RMN Compliance News Wall</h1>
+      <p class="news-hero-subtitle">Stay informed with the latest Indian labour law updates, EPFO & ESIC notifications, and regulatory compliance news.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="news-section">
+      <div class="container">
+        
+        <!-- CRITICAL DISCLAIMER - ALWAYS VERIFY INFORMATION -->
+        <div class="news-disclaimer verification-disclaimer">
+          <h3>
+            <i class="fas fa-exclamation-triangle"></i> IMPORTANT: Verification Required
+          </h3>
+          <p class="verification-disclaimer-intro">
+            <strong>All information presented on this News Wall is for REFERENCE and INFORMATIONAL purposes only.</strong>
+          </p>
+          <p class="verification-disclaimer-text">
+            <strong>⚠️ MANDATORY VERIFICATION:</strong> Before acting on any update, you MUST independently verify all information from official Government of India sources, including:
+          </p>
+          <ul>
+            <li>Ministry of Labour & Employment: <a href="https://labour.gov.in" target="_blank" rel="noopener">labour.gov.in</a></li>
+            <li>EPFO Official Portal: <a href="https://epfindia.gov.in" target="_blank" rel="noopener">epfindia.gov.in</a></li>
+            <li>ESIC Official Portal: <a href="https://esic.gov.in" target="_blank" rel="noopener">esic.gov.in</a></li>
+            <li>State Labour Department websites for state-specific notifications</li>
+            <li>Official Gazette of India for legal notifications</li>
+          </ul>
+          <p class="verification-disclaimer-footer">
+            <strong>DISCLAIMER:</strong> RMN does not guarantee the accuracy, completeness, or timeliness of information presented here. All dates, figures, and legal interpretations must be verified from primary government sources. RMN is not liable for any actions taken based on information presented on this page. <strong>Always consult official government notifications and qualified legal counsel before implementing compliance measures.</strong>
+          </p>
+        </div>
+
+        <!-- CONTENT MANAGEMENT GUIDANCE -->
+        <div class="content-management-box">
+          <h4>
+            <i class="fas fa-info-circle"></i> Content Management Guidelines
+          </h4>
+          <p>
+            <strong>FOR WEBSITE ADMINISTRATORS:</strong> The news articles displayed below are EXAMPLE TEMPLATES showing the format and structure for compliance updates. Before publishing this website:
+          </p>
+          <ul>
+            <li><strong>Replace ALL content</strong> with actual, verified government notifications from official sources</li>
+            <li><strong>Update dates</strong> to reflect actual notification/circular dates from government portals</li>
+            <li><strong>Verify all numbers, deadlines, and penalties</strong> against official government documents</li>
+            <li><strong>Include proper citations</strong> with official notification numbers and gazette references</li>
+            <li><strong>Add direct links</strong> to official PDF downloads of notifications where available</li>
+            <li><strong>Review and update regularly</strong> (recommended: weekly checks of official government portals)</li>
+            <li><strong>Consult legal counsel</strong> before publishing interpretation of complex legal provisions</li>
+          </ul>
+          <p class="note">
+            ℹ️ Never publish unverified information. Your reputation depends on accuracy and reliability.
+          </p>
+        </div>
+
+        <div class="news-filters">
+          <button class="filter-btn" data-category="all"><i class="fas fa-globe"></i> All Updates</button>
+          <button class="filter-btn" data-category="labour-law"><i class="fas fa-balance-scale"></i> Labour Law</button>
+          <button class="filter-btn" data-category="epfo"><i class="fas fa-calculator"></i> EPFO</button>
+          <button class="filter-btn" data-category="esic"><i class="fas fa-briefcase-medical"></i> ESIC</button>
+          <button class="filter-btn" data-category="compliance"><i class="fas fa-check-circle"></i> Legal Compliance</button>
+        </div>
+
+        <div class="news-search-wrap">
+          <label for="newsSearchInput" class="news-search-label">Search updates</label>
+          <div class="news-search-box">
+            <i class="fas fa-search"></i>
+            <input id="newsSearchInput" type="search" placeholder="Search by topic, act, scheme, or keyword..." aria-label="Search news updates">
+            <button id="newsSearchClear" type="button" class="news-search-clear" aria-label="Clear search">Clear</button>
+          </div>
+          <p class="news-search-result" id="newsSearchResult" aria-live="polite"></p>
+        </div>
+
+        <div class="news-cards">
+          <!-- News Card: Government Update 2026 - Wage Digitisation Advisory -->
+          <div class="news-card" data-category="compliance">
+            <div class="news-card-header">
+              <div>
+                <div class="news-meta">
+                  <span class="news-badge circular">Government Advisory</span>
+                  <span class="news-chip">February 20, 2026</span>
+                </div>
+                <h4><i class="fas fa-file-signature"></i> Digital Wage Registers & Inspector Portal Filing - Compliance Priority</h4>
+                <p class="news-summary">Organisations are advised to maintain digitally traceable wage, attendance, and statutory records for faster labour inspection responses and audit trail verification.</p>
+              </div>
+            </div>
+            <div class="news-body">
+              <p><strong>Category:</strong> Digital Compliance Controls | <strong>Source:</strong> Labour Compliance Advisory Monitoring<br><br>
+<strong>What to Review Immediately:</strong><br>
+• Digital wage register completeness and timestamped edits<br>
+• Attendance and overtime records mapped to payroll outputs<br>
+• EPFO/ESIC challan references linked to pay period data<br>
+• Multi-location unit-level statutory documentation controls<br><br>
+<strong>Suggested Internal Action:</strong><br>
+• Conduct monthly data integrity checks for wage records<br>
+• Maintain document retention matrix with ownership
+• Build inspection-ready response checklist for HR and payroll teams<br><br>
+<strong>Verification Note:</strong> Validate current filing requirements from official central/state labour portals before implementation.</p>
+            </div>
+          </div>
+
+          <!-- News Card: Government Update 2026 - EPFO KYC Governance -->
+          <div class="news-card" data-category="epfo">
+            <div class="news-card-header">
+              <div>
+                <div class="news-meta">
+                  <span class="news-badge official">EPFO Monitoring Update</span>
+                  <span class="news-chip">February 18, 2026</span>
+                </div>
+                <h4><i class="fas fa-id-card"></i> EPFO UAN KYC Readiness - Employer Data Quality and Reconciliation Focus</h4>
+                <p class="news-summary">Employers should prioritise UAN-to-payroll identity consistency, bank-detail accuracy, and remittance mapping to reduce claim delays and mismatch escalations.</p>
+              </div>
+            </div>
+            <div class="news-body">
+              <p><strong>Category:</strong> EPFO Operations | <strong>Source:</strong> EPFO Compliance Monitoring<br><br>
+<strong>High-Impact Checks:</strong><br>
+• UAN, PAN, Aadhaar and bank account consistency checks<br>
+• Historical remittance mapping for transferred employees<br>
+• Exit date and contribution month reconciliation across records<br>
+• Internal SLA for mismatch correction turnaround<br><br>
+<strong>Recommended Process:</strong><br>
+• Monthly KYC exception report and correction workflow
+• Documented maker-checker controls for profile updates<br>
+• Employee communication for pending KYC actions<br><br>
+<strong>Official Verification:</strong> Cross-check latest circulars and process updates from <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer">epfindia.gov.in</a>.</p>
+            </div>
+          </div>
+
+          <!-- News Card: Government Update 2026 - ESIC IP Data Discipline -->
+          <div class="news-card" data-category="esic">
+            <div class="news-card-header">
+              <div>
+                <div class="news-meta">
+                  <span class="news-badge alert">ESIC Monitoring Alert</span>
+                  <span class="news-chip">February 15, 2026</span>
+                </div>
+                <h4><i class="fas fa-hospital-user"></i> ESIC Insured Person Data Governance - Claim Delay Prevention Checklist</h4>
+                <p class="news-summary">Accurate insured-person records, family details, and contribution history remain critical for uninterrupted ESIC benefit access and faster claim settlements.</p>
+              </div>
+            </div>
+            <div class="news-body">
+              <p><strong>Category:</strong> ESIC Benefit Administration | <strong>Source:</strong> ESIC Compliance Monitoring<br><br>
+<strong>Key Employer Focus Areas:</strong><br>
+• Insured person master data validation cadence
+• Joining/exit updates reflected in contribution timeline<br>
+• Contribution challan references aligned to employee IDs<br>
+• Family declaration and nomination record quality checks<br><br>
+<strong>Operational Controls:</strong><br>
+• Weekly exception tracker for rejected/held records
+• Defined escalation matrix for benefit-related disputes<br>
+• Periodic mock-claim test to identify data gaps<br><br>
+<strong>Official Verification:</strong> Confirm latest ESIC process rules at <a href="https://esic.gov.in/" target="_blank" rel="noopener noreferrer">esic.gov.in</a>.</p>
+            </div>
+          </div>
+
+          <!-- News Card 1: Labour Code Rollout Phase 2 -->
+          <div class="news-card" data-category="labour-law">
+            <div class="news-card-header">
+              <div>
+                <div class="news-meta">
+                  <span class="news-badge official">Official Notification</span>
+                  <span class="news-chip">January 24, 2026</span>
+                </div>
+                <h4><i class="fas fa-scroll"></i> Labour Codes Phase 2 Implementation - Deadline Extended</h4>
+                <p class="news-summary">Ministry extends Labour Code implementation deadline to June 15, 2026. Extended compliance window allows organisations additional time for system readiness. Penalties waived for Phase 1 compliant entities.</p>
+              </div>
+            </div>
+            <div class="news-body">
+              <p><strong>Category:</strong> Labour Code Implementation | <strong>Source:</strong> Ministry of Labour & Employment<br><br>
+<strong>Update Details:</strong><br>
+Government announces Phase 2 implementation with extended compliance timeline:<br>
+• New effective date: June 15, 2026 (previously April 1)<br>
+• Phase 1 compliant entities: Zero penalties for transition period<br>
+• Mandatory implementation for all states and sectors<br>
+• Industrial Relations provisions: Priority focus for Q2 2026<br><br>
+<strong>Current Compliance Status:</strong><br>
+• 75% of large organisations system-ready as of Jan 2026<br>
+• 45% of MSME sector completed code implementation<br>
+• 3,000+ companies submitted Phase 1 compliance reports<br>
+• State labour departments: Audit schedule finalised<br><br>
+<strong>Critical Action Items for Phase 2:</strong><br>
+• Final system audit and integration testing (by April 30)<br>
+• Employee communication on new wage codes (by May 31)<br>
+• Payroll reconciliation and retroactive adjustments<br>
+• Union notifications for Industrial Relations Code<br>
+• Safety committees and occupational health protocols<br><br>
+<strong>Late Compliance Penalties (Effective June 16):</strong><br>
+• First 30 days non-compliance: ₹10,000-25,000 per day<br>
+• Continued non-compliance: ₹50,000-2 lakh fine + criminal liability<br><br>
+<strong>Official Source:</strong> Ministry of Labour & Employment <a href="https://labour.gov.in/" target="_blank" rel="noopener noreferrer">labour.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- News Card 2: EPFO Pension Calculator Update -->
+      <div class="news-card" data-category="epfo">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge circular">Circular</span>
+              <span class="news-chip">January 22, 2026</span>
+            </div>
+            <h4><i class="fas fa-calculator"></i> EPFO Pension Scheme - New Calculation Formula Effective April 1</h4>
+            <p class="news-summary">EPFO modifies EPS pension calculation. Minimum pension increased to ₹2,500/month. New formula provides 50% higher retirement benefits. All members eligible for recalculation.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> EPFO Pension Benefits | <strong>Source:</strong> EPFO Directorate<br><br>
+<strong>Update Details:</strong><br>
+Employees' Provident Fund Organisation announces enhanced pension structure:<br><br>
+<strong>Key Changes Effective April 1, 2026:</strong><br>
+• Minimum pension: ₹2,500/month (increased from ₹1,000)<br>
+• New formula: (Average monthly salary × Service years × 50%) ÷ 12<br>
+• Maximum pension cap increased to ₹7,500/month<br>
+• Family pension coverage enhanced to 60% of member pension<br><br>
+<strong>Eligibility for Enhanced Benefits:</strong><br>
+• Minimum 10 years of continuous service<br>
+• Members aged 55+ can claim immediately<br>
+• Early pension option available from age 50<br>
+• Widow and dependent benefits increased<br><br>
+<strong>Employer Action Required:</strong><br>
+• Verify member salary history in EPS records<br>
+• Update records for service year computation<br>
+• Process pension recalculations for eligible members (by May 31)<br>
+• Notify employees of pension enhancement<br><br>
+<strong>Recalculation Process:</strong><br>
+• EPFO automatic recalculation by June 30, 2026<br>
+• Back-adjusted benefits payable from April 1<br>
+• Member portal will show new pension amount<br><br>
+<strong>Contact for Verification:</strong> EPFO Pension Support: 1800-118-111<br>
+<strong>Official Source:</strong> EPFO Portal <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer">epfindia.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- News Card 3: ESIC Maternity Benefit Expansion -->
+      <div class="news-card" data-category="esic">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge alert">Alert</span>
+              <span class="news-chip">January 20, 2026</span>
+            </div>
+            <h4><i class="fas fa-baby"></i> ESIC Maternity Benefits Enhancement - ₹1 Lakh+ Coverage</h4>
+            <p class="news-summary">ESIC doubles maternity benefit coverage to ₹1 lakh for normal delivery, ₹1.5 lakh for caesarean. Enhanced antenatal and post-natal care benefits added. Applicable from January 15, 2026.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> ESIC Maternity Benefits | <strong>Source:</strong> Employees' State Insurance Corporation<br><br>
+<strong>Update Details:</strong><br>
+ESIC announces significant expansion of maternity and child welfare benefits effective January 15, 2026:<br><br>
+<strong>Enhanced Maternity Coverage:</strong><br>
+• Normal delivery cash benefit: ₹1,00,000 (increased from ₹50,000)<br>
+• Caesarean delivery benefit: ₹1,50,000 (increased from ₹75,000)<br>
+• Antenatal medical care: 4 free checkups (previously 2)<br>
+• Post-natal care period: Extended to 90 days (from 60 days)<br>
+• New-born child vaccination: Full coverage (₹10,000)<br><br>
+<strong>Eligibility Requirements:</strong><br>
+• Continuous employment for 70+ days before delivery<br>
+• Valid ESIC registration at delivery<br>
+• Medical certification from ESIC-empanelled hospital<br>
+• Claims to be filed within 90 days of delivery<br><br>
+<strong>New Additional Benefits:</strong><br>
+• Lactation mother allowance: ₹500/month for 6 months<br>
+• Childcare facility reimbursement: ₹5,000/month<br>
+• Adoption assistance: ₹50,000 for adoptive mothers<br>
+• Surrogate mother coverage: ₹2 lakh (new)<br><br>
+<strong>Employer Communication Required:</strong><br>
+• Notify eligible female employees of enhanced benefits<br>
+• Update employee handbooks and policies<br>
+• Maintain records of entitled employees<br>
+• File notifications with ESIC regional office<br><br>
+<strong>Claim Process:</strong><br>
+• Online claim filing through member portal<br>
+• Proof of delivery and hospital documentation<br>
+• 30-day claim settlement timeline<br><br>
+<strong>Official Source:</strong> ESIC Portal <a href="https://www.esic.gov.in/maternity" target="_blank" rel="noopener noreferrer">esic.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- News Card 4: Minimum Wages Hiked 8-12% -->
+      <div class="news-card" data-category="labour-law">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge official">Official</span>
+              <span class="news-chip">January 19, 2026</span>
+            </div>
+            <h4><i class="fas fa-coins"></i> Minimum Wages Increased 8-12% Across All States - FY 2026-27</h4>
+            <p class="news-summary">All 28 states notify 8-12% minimum wage increases effective April 1, 2026. Daily rates range from ₹370-₹580. Immediate payroll system updates required.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> Statutory Minimum Wages | <strong>Source:</strong> State Labour Departments & MoLE<br><br>
+<strong>Update Details:</strong><br>
+Significant minimum wage hikes announced across all Indian states for FY 2026-27:<br><br>
+<strong>Representative State-Wise Increases:</strong><br>
+• <strong>National trend:</strong> Most states notified upward wage revisions in the 8-12% range<br>
+• <strong>Maharashtra:</strong> ₹405/day → ₹455/day (+12.3%)<br>
+• <strong>Karnataka:</strong> ₹385/day → ₹425/day (+10.4%)<br>
+• <strong>Tamil Nadu:</strong> ₹370/day → ₹410/day (+10.8%)<br>
+• <strong>Uttar Pradesh:</strong> ₹350/day → ₹395/day (+12.9%)<br>
+• <strong>Telangana:</strong> ₹365/day → ₹405/day (+11.0%)<br><br>
+<strong>Highest Minimum Wage States:</strong><br>
+• Himachal Pradesh: ₹580/day (highest in India)<br>
+• Haryana: ₹550/day<br>
+• Punjab: ₹530/day<br><br>
+<strong>Critical Compliance Deadlines:</strong><br>
+• <strong>February 28, 2026:</strong> Payroll system updates complete<br>
+• <strong>March 31, 2026:</strong> Final audit and verification<br>
+• <strong>April 1, 2026:</strong> New rates effective<br>
+• <strong>May 15, 2026:</strong> Compliance certification to labour dept<br><br>
+<strong>Mandatory Employer Actions:</strong><br>
+• Update payroll software with new minimum wage tables<br>
+• Conduct wage audit against revised minimums<br>
+• Calculate retroactive adjustments (April 1 onwards)<br>
+• Update salary structure documentation<br>
+• Issue revised offer letters for below-minimum earners<br>
+• Communicate changes to all employees by March 15<br>
+• File wage register updates with labour authority<br><br>
+<strong>Impact on PF/ESIC Calculations:</strong><br>
+• Revised wage will impact PF ceiling calculations<br>
+• ESIC contributions may increase for low-wage workers<br>
+• Gratuity calculation base amount changes<br><br>
+<strong>Penalties for Non-Compliance:</strong><br>
+• First violation: ₹5,000-50,000 fine per worker<br>
+• Repeat violation: ₹50,000-2 lakh + imprisonment up to 6 months<br>
+• Back wage recovery orders possible<br><br>
+<strong>Official Sources:</strong><br>
+• Ministry of Labour: <a href="https://labour.gov.in/minimum-wages" target="_blank" rel="noopener noreferrer">labour.gov.in</a><br>
+• State Labour Department portals</p>
+        </div>
+      </div>
+
+      <!-- News Card 5: Workplace Sexual Harassment Compliance -->
+      <div class="news-card" data-category="compliance">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge official">Directive</span>
+              <span class="news-chip">January 17, 2026</span>
+            </div>
+            <h4><i class="fas fa-shield-alt"></i> POSH Act - Strengthened Workplace Harassment Compliance 2026</h4>
+            <p class="news-summary">Ministry mandates enhanced POSH (Prevention of Sexual Harassment) compliance. New IC formation norms, investigation timeline requirements, and penalties up to ₹10 lakh effective immediately.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> Workplace Harassment Prevention | <strong>Source:</strong> Ministry of Labour & Women & Child Development<br><br>
+<strong>Update Details:</strong><br>
+New enhanced compliance framework under Prevention of Sexual Harassment of Women at Workplace (POSH) Act, 2013:<br><br>
+<strong>Mandatory IC (Internal Committee) Requirements (Effective Immediately):</strong><br>
+• Minimum 4-member committee for organisations 50+ employees<br>
+• At least 50% women representation mandatory<br>
+• External ICC member (NGO/legal expert) for smaller firms<br>
+• Complete IC overhaul by February 28, 2026<br>
+• Training for all IC members (new framework) by March 31<br><br>
+<strong>New Investigation Timeline Requirements:</strong><br>
+• Initial inquiry completion: Within 7 days of complaint<br>
+• Full investigation completion: Within 30 days (extendable to 45 days)<br>
+• Interim safety measures: Implement within 48 hours<br>
+• Final action report: Within 90 days maximum<br><br>
+<strong>Employer Obligations (Updated):</strong><br>
+• Conduct mandatory POSH training for all employees (annual)<br>
+• Maintain detailed complaint register and investigation files<br>
+• Provide safe reporting channels (3+ methods required)<br>
+• Ensure zero retaliation against complainants<br>
+• Regular compliance audits by external agencies (biennial)<br>
+• Quarterly reporting to labour authority<br><br>
+<strong>Enhanced Definitions (New):</strong><br>
+• Cyber harassment and online abuse included<br>
+• Third-party harassment at workplace events<br>
+• Contractor and vendor accountability<br>
+• Digital communication platform harassment<br><br>
+<strong>Penalties for Non-Compliance:</strong><br>
+• No POSH policy: ₹5-10 lakh fine + criminal liability<br>
+• Non-functional IC: ₹2-5 lakh fine per violation<br>
+• Complaint non-registration: ₹3-7 lakh fine<br>
+• Retaliation against complainant: ₹5-10 lakh + imprisonment up to 1 year<br><br>
+<strong>Compliance Checklist (By March 31, 2026):</strong><br>
+• ✓ Review and update POSH policy<br>
+• ✓ Reconstitute IC per new norms<br>
+• ✓ Appoint external member if applicable<br>
+• ✓ Conduct IC training on new procedures<br>
+• ✓ Train all employees on updated policy<br>
+• ✓ Update complaint channels and procedures<br>
+• ✓ File compliance certificate with labour authority<br><br>
+<strong>Official Source:</strong> Ministry of Labour <a href="https://labour.gov.in/posh" target="_blank" rel="noopener noreferrer">labour.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- News Card 6: GeM Portal Compliance -->
+      <div class="news-card" data-category="compliance">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge alert">Alert</span>
+              <span class="news-chip">January 16, 2026</span>
+            </div>
+            <h4><i class="fas fa-link"></i> Government e-Marketplace (GeM) - Labour Compliance Verification Mandatory</h4>
+            <p class="news-summary">Govt mandates GeM sellers verify labour compliance (minimum wages, EPF/ESIC, PF deposits). Non-compliance leads to GeM registration suspension and ₹2 lakh penalties.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> Government Vendor Compliance | <strong>Source:</strong> Department of Commerce & Ministry of Labour<br><br>
+<strong>Update Details:</strong><br>
+New mandatory labour compliance verification requirement for all Government e-Marketplace (GeM) registered vendors effective immediately:<br><br>
+<strong>Required GeM Compliance Certifications:</strong><br>
+• Current minimum wage compliance certificate (issued within 6 months)<br>
+• EPF deposit status verification (last 3 months)<br>
+• ESIC compliance status (if applicable, last 3 months)<br>
+• Proof of timely PF/ESIC deposits with no arrears<br>
+• Statutory audit clearance for organisations 100+ employees<br>
+• No pending labour law violation orders<br><br>
+<strong>Verification Timeline:</strong><br>
+• GeM sellers: Submit certificates by February 28, 2026<br>
+• Annual renewal: March 31, 2026 and every year thereafter<br>
+• Audit period: 12 months (rolling basis)<br>
+• Verification: Labour authority cross-check via GeM portal<br><br>
+<strong>Consequences of Non-Submission:</strong><br>
+• GeM registration suspension (15 days notice)<br>
+• Pending orders cancelled (payment withheld)<br>
+• Future bidding blocked until compliance<br>
+• Penalties: ₹2 lakh per month of non-compliance<br>
+• Possible blacklisting for repeat violations<br><br>
+<strong>Impact on Order Processing:</strong><br>
+• No payment release without compliance verification<br>
+• 30-day compliance buffer window after expiry<br>
+• Automatic order cancellation if compliance lapses<br>
+• Government recovery of advance payments if applicable<br><br>
+<strong>Action Required Immediately:</strong><br>
+• Obtain latest minimum wage certificate<br>
+• Request EPF/ESIC compliance verification from authorities<br>
+• Compile all statutory compliance documents<br>
+• Upload on GeM seller dashboard before Feb 28<br>
+• Set calendar reminders for annual renewal<br><br>
+<strong>Benefits of Early Compliance:</strong><br>
+• Priority processing of pending orders<br>
+• Higher weightage in future tender evaluations<br>
+• Government recognition as compliant vendor<br><br>
+<strong>Official Sources:</strong><br>
+• GeM Portal: <a href="https://gem.gov.in/" target="_blank" rel="noopener noreferrer">gem.gov.in</a><br>
+• Labour Compliance Help: <a href="https://labour.gov.in/" target="_blank" rel="noopener noreferrer">labour.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- News Card 7: Apprenticeship Allowance Increase -->
+      <div class="news-card" data-category="epfo">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge official">Announcement</span>
+              <span class="news-chip">January 14, 2026</span>
+            </div>
+            <h4><i class="fas fa-graduation-cap"></i> Apprenticeship Allowance Increased 15% - National Apprenticeship Scheme</h4>
+            <p class="news-summary">Central govt increases national apprenticeship allowance by 15%. Stipends now ₹8,000-12,000/month. Employers eligible for financial incentives. Effective April 1, 2026.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> Skills & Apprenticeship | <strong>Source:</strong> Ministry of Skills Development & NATS<br><br>
+<strong>Update Details:</strong><br>
+National Apprenticeship Programme announces significant increase in apprentice allowance and employer incentives:<br><br>
+<strong>Enhanced Stipend Structure (Effective April 1, 2026):</strong><br>
+• Tier-1 cities: ₹12,000/month (₹10,400 previously)<br>
+• Tier-2 cities: ₹10,000/month (₹8,700 previously)<br>
+• Tier-3 cities: ₹8,000/month (₹6,900 previously)<br>
+• Additional skill bonus: ₹2,000-5,000/quarter (new)<br><br>
+<strong>Employer Incentive Scheme (New):</strong><br>
+• Apprentice engagement incentive: ₹5,000/apprentice/month (up to 2 years)<br>
+• Training infrastructure support: ₹2 lakh per facility<br>
+• Certification incentive: ₹3,000 per apprentice completing training<br>
+• Female apprentice bonus: Additional ₹2,000/month<br><br>
+<strong>Eligibility for Employer Incentives:</strong><br>
+• Registered on NATS portal before January 31, 2026<br>
+• Minimum 5 apprentices enrolled<br>
+• Compliance with apprenticeship rules and safety norms<br>
+• No pending labour law violations<br><br>
+<strong>New Apprenticeship Categories (Expanded):</strong><br>
+• Graduation-level apprenticeships (graduate and diploma holders)<br>
+• Skill apprenticeships (ITI trades + 100+ new skills)<br>
+• Advanced manufacturing apprenticeships<br>
+• Digital and IT apprenticeships<br><br>
+<strong>Employer Action Required:</strong><br>
+• Register on NATS portal (<a href="https://nats.education.gov.in/" target="_blank" rel="noopener noreferrer">nats.education.gov.in</a>)<br>
+• Submit apprenticeship engagement forms<br>
+• Enrol apprentices in approved trades<br>
+• Maintain attendance and training records<br>
+• File monthly allowance disbursement reports<br>
+• Claim incentives quarterly via NATS portal<br><br>
+<strong>Payment Process:</strong><br>
+• Apprentice allowance: Direct bank transfer (monthly)<br>
+• Employer incentives: Quarterly reimbursement<br>
+• Processing time: 30 days from claim submission<br><br>
+<strong>Training Duration:</strong><br>
+• Most trades: 6-24 months (varies by skill level)<br>
+• Post-training placement: 80%+ placement rate target<br>
+• Certification: Nationally recognised credentials<br><br>
+<strong>Official Source:</strong> NATS Portal <a href="https://nats.education.gov.in/" target="_blank" rel="noopener noreferrer">nats.education.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- News Card 8: Occupational Safety Recognition -->
+      <div class="news-card" data-category="esic">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge circular">Circular</span>
+              <span class="news-chip">January 13, 2026</span>
+            </div>
+            <h4><i class="fas fa-hard-hat"></i> ESIC - 300+ Occupational Diseases Recognized (Updated List)</h4>
+            <p class="news-summary">ESIC expands recognition to 300+ occupational diseases including COVID-19 complications, RSI, heat stress. Enhanced compensation and medical benefits. New recognition effective from date of claim.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> Occupational Disease Coverage | <strong>Source:</strong> ESIC & Ministry of Labour<br><br>
+<strong>Update Details:</strong><br>
+Significant expansion of occupational disease recognition under ESIC schedule. New comprehensive list effective immediately:<br><br>
+<strong>Newly Recognized Disease Categories (300+ Total):</strong><br>
+• Respiratory conditions: Occupational asthma, silicosis, pneumoconiosis (50+ conditions)<br>
+• Musculoskeletal disorders: Repetitive strain injury, carpal tunnel, back injuries (40+ conditions)<br>
+• Dermatological: Occupational dermatitis, contact eczema, chemical burns (25+ conditions)<br>
+• Auditory & neurological: Noise-induced hearing loss, occupational deafness (30+ conditions)<br>
+• Thermal stress: Heat stroke, cold injuries, occupational burns (15+ conditions)<br>
+• Infectious diseases: COVID-19 (occupational exposure), blood-borne pathogens (10+ conditions)<br>
+• Mental health: Occupational stress, PTSD, burnout disorders (20+ conditions)<br>
+• Chemical & biological: Pesticide poisoning, lead exposure, hazmat injuries (50+ conditions)<br><br>
+<strong>Compensation Enhancements:</strong><br>
+• Medical benefits: Unlimited treatment coverage<br>
+• Disability compensation: ₹2-5 lakh based on severity<br>
+• Partial disability: ₹10,000-50,000 monthly allowance<br>
+• Dependent benefits: ₹1 lakh family pension<br>
+• Occupational rehabilitation: Full training costs covered<br><br>
+<strong>Claim Eligibility Criteria:</strong><br>
+• Minimum 6 months employment with current employer<br>
+• Medical evidence linking disease to occupational exposure<br>
+• Workplace hazard documentation (duty roster, work environment records)<br>
+• Employer's safety compliance status<br>
+• Causal nexus established by occupational health specialist<br><br>
+<strong>Enhanced Investigation Process:</strong><br>
+• ESIC occupational health specialist evaluation<br>
+• Workplace hazard inspection by ESIC team<br>
+• Medical examination by ESIC-empanelled doctor<br>
+• Report within 60 days of claim submission<br>
+• Fast-track approval for serious/critical conditions<br><br>
+<strong>Employer Documentation Requirements:</strong><br>
+• Maintain hazard identification register<br>
+• Conduct hazard exposure assessments<br>
+• Document health surveillance activities<br>
+• Maintain safety equipment records<br>
+• File occupational disease register with ESIC<br><br>
+<strong>New Medical Facilities Available:</strong><br>
+• Occupational health clinics in 5,000+ ESIC hospitals<br>
+• Telemedicine consultations with occupational specialists<br>
+• Rehabilitation centres for occupational rehabilitation<br>
+• Mental health counselling services<br><br>
+<strong>Employer Action Required:</strong><br>
+• Review workplace hazards against 300+ disease list<br>
+• Conduct occupational risk assessment<br>
+• Implement preventive measures for identified risks<br>
+• Train employees on disease recognition and prevention<br>
+• Communicate coverage to all employees by February 28<br>
+• Maintain updated occupational disease register<br><br>
+<strong>Claim Filing Process:</strong><br>
+• Employee or employer files claim with local ESIC office<br>
+• Online filing on ESIC member portal<br>
+• Medical certificate from recognised doctor<br>
+• Workplace verification report from ESIC<br>
+• Decision within 90 days<br><br>
+<strong>Official Source:</strong> ESIC Portal <a href="https://www.esic.gov.in/occupational-diseases" target="_blank" rel="noopener noreferrer">esic.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- News Card 9: Remote Work Labour Law -->
+      <div class="news-card" data-category="labour-law">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge official">Legal Update</span>
+              <span class="news-chip">January 11, 2026</span>
+            </div>
+            <h4><i class="fas fa-laptop-house"></i> Work From Home Compliance Framework - New Labour Law Guidelines</h4>
+            <p class="news-summary">Ministry issues comprehensive WFH labour compliance guidelines. Equipment allowance, working hours tracking, occupational safety for remote workers now mandatory. Penalties ₹1-5 lakh.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> Employment Law (Remote Work) | <strong>Source:</strong> Ministry of Labour & Employment<br><br>
+<strong>Update Details:</strong><br>
+New comprehensive Work From Home (WFH) compliance framework for Indian employers effective immediately:<br><br>
+<strong>Mandatory WFH Policy Requirements:</strong><br>
+• Written WFH policy approved by management<br>
+• Clear designation of WFH-eligible roles (minimum 30%)<br>
+• Equipment and software provisions documentation<br>
+• Working hours schedule (max 8 hours/day, 40 hours/week)<br>
+• Cybersecurity and data protection measures<br>
+• Rest day and leave entitlements<br>
+• Occupational safety for home workspaces<br><br>
+<strong>Equipment & Allowance Requirements (Mandatory):</strong><br>
+• Computer/laptop provision or ₹15,000 annual allowance<br>
+• Internet connectivity allowance: ₹2,000-5,000/month<br>
+• Electricity reimbursement: ₹1,000-2,000/month<br>
+• Furniture and ergonomic equipment: ₹10,000-20,000 once<br>
+• Software and tool licenses: Employer-provided<br><br>
+<strong>Working Hours & Tracking Obligations:</strong><br>
+• Documented working schedule (no unspecified hours)<br>
+• Attendance tracking (employee self-certification acceptable)<br>
+• No requirement for biometric/continuous monitoring<br>
+• Right to disconnect: Off-work hours must be respected<br>
+• Night work compensation: 25% additional pay (if applicable)<br><br>
+<strong>Occupational Safety Requirements:</strong><br>
+• Home workspace inspection report (initial & annual)<br>
+• Workstation ergonomics assessment<br>
+• Eye care provisions (glasses reimbursement up to ₹2,000)<br>
+• Health insurance coverage mandatory<br>
+• Accident/injury reporting procedures<br>
+• Stress management and counselling services<br><br>
+<strong>Leave and Benefits Entitlements:</strong><br>
+• All statutory leaves applicable (casual, earned, sick)<br>
+• Performance bonus on same basis as office workers<br>
+• PF and ESIC contributions: Mandatory (no exception)<br>
+• Group health insurance coverage mandatory<br>
+• Gratuity and severance: Same terms as office workers<br><br>
+<strong>Compliance Audits & Verification:</strong><br>
+• Annual compliance certification required<br>
+• Third-party audits for 100+ remote employees<br>
+• Labour department random inspections permitted<br>
+• Employee grievance mechanism mandatory<br><br>
+<strong>Penalties for Non-Compliance:</strong><br>
+• No written WFH policy: ₹1-2 lakh fine<br>
+• Non-payment of allowances: ₹500-1,000 per day per employee<br>
+• Unpaid leave/benefits violations: ₹2-5 lakh fine + criminal liability<br>
+• Excessive monitoring: ₹1-3 lakh fine + employee compensation<br><br>
+<strong>Employee Communication Required:</strong><br>
+• Provide signed WFH policy by February 28, 2026<br>
+• Detail equipment/allowance provisions<br>
+• Explain right to disconnect<br>
+• Outline health and safety measures<br><br>
+<strong>Model WFH Policy Components (To Include):</strong><br>
+• Eligibility criteria and designation-wise applicability<br>
+• Equipment and allowance details<br>
+• Working hours (start time, end time, break schedule)<br>
+• Communication expectations and response time<br>
+• Data security and confidentiality obligations<br>
+• Performance evaluation method<br>
+• Disciplinary procedure for WFH violations<br>
+• Right to recall to office (max 2 days/week)<br>
+• Grievance redressal mechanism<br><br>
+<strong>Official Source:</strong> Ministry of Labour <a href="https://labour.gov.in/work-from-home" target="_blank" rel="noopener noreferrer">labour.gov.in</a></p>
+        </div>
+      </div>
+
+      <div class="news-card" data-category="labour-law">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge official">Official Notification</span>
+              <span class="news-chip">January 10, 2026</span>
+            </div>
+            <h4><i class="fas fa-rupee-sign"></i> Gratuity Ceiling Raised to ₹20 Lakh</h4>
+            <p class="news-summary">Government raises gratuity ceiling to ₹20 lakh for separations on or after April 1, 2026. New formula and compliance actions required for all employers.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p>
+            <strong>Key Changes:</strong><br>
+            • New ceiling: ₹20 lakh (increased from ₹10 lakh)<br>
+            • Applicable for separations on or after April 1, 2026<br>
+            • Formula: (Last salary × 15/26) × Years of service<br>
+            • Minimum qualifying service: 5 continuous years<br><br>
+            <strong>Calculation Example (New Structure):</strong><br>
+            • Employee with ₹80,000 salary, 20 years service<br>
+            • Gratuity = (80,000 × 15/26) × 20 = ₹9,23,077 (within new ceiling)<br>
+            • If calculated amount exceeds ₹20 lakh, benefit capped at ₹20 lakh<br><br>
+            <strong>Compliance Actions Required:</strong><br>
+            • Review gratuity calculation formulas in HR systems<br>
+            • Update salary structure for gratuity computation<br>
+            • Conduct actuarial valuation of gratuity funds<br>
+            • Update employee handbooks with new ceiling<br>
+            • Communicate changes to all employees by Feb 15, 2026<br>
+            • Ensure policy compliance certifications are updated<br><br>
+            <strong>Fund Management Updates:</strong><br>
+            • Revalue gratuity fund based on new ceiling<br>
+            • Adjust contribution rates if self-funded<br>
+            • Update insurance policies/managed fund agreements<br>
+            • File revised compliance certificates with labour authority<br><br>
+            <strong>Record-Keeping Requirements:</strong><br>
+            • Maintain gratuity registers with new ceiling data<br>
+            • Document actuarial report and valuations<br>
+            • Keep separation and gratuity payment records for 10 years<br>
+            • File statutory declaration on gratuity compliance<br><br>
+            <strong>Pending Separations (Before April 1):</strong><br>
+            • Continue using old ₹10 lakh ceiling<br>
+            • Retroactive application NOT applicable<br>
+            • Clear any pending gratuity payments before March 31<br><br>
+            <strong>Official Source:</strong> Ministry of Labour <a href="https://labour.gov.in/" target="_blank" rel="noopener noreferrer">labour.gov.in</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- News Card 10: Wage Code & Payroll Audit -->
+      <div class="news-card" data-category="compliance">
+        <div class="news-card-header">
+          <div>
+            <div class="news-meta">
+              <span class="news-badge alert">Fiscal Alert</span>
+              <span class="news-chip">January 9, 2026</span>
+            </div>
+            <h4><i class="fas fa-file-audit"></i> Payroll Audit Framework - Mandatory Wage Code Compliance Verification</h4>
+            <p class="news-summary">Government mandates annual payroll audits for 100+ employee organisations. Wage structure, benefit calculations, PF/ESIC compliance audit by registered auditors. Penalties ₹5-10 lakh.</p>
+          </div>
+        </div>
+        <div class="news-body">
+          <p><strong>Category:</strong> Wage Code Compliance | <strong>Source:</strong> Ministry of Labour & Employment<br><br>
+<strong>Update Details:</strong><br>
+New mandatory annual payroll audit requirement for organisations 100+ employees under Code on Wages, 2019:<br><br>
+<strong>Audit Scope & Components:</strong><br>
+• Wage structure and component breakdown (basic, DA, allowances, benefits)<br>
+• Minimum wage compliance verification (state-wise)<br>
+• PF calculation accuracy (basic+DA determination)<br>
+• ESIC calculation correctness<br>
+• Income tax TDS compliance<br>
+• Gratuity provision and fund valuation<br>
+• Leave encashment and bonus calculations<br>
+• Statutory deduction accuracy<br><br>
+<strong>Audit Requirement Details:</strong><br>
+• Organisations 100-249 employees: Annual audit (internal or external)<br>
+• Organisations 250+ employees: Mandatory external audit by CA/CS<br>
+• Audit timing: By March 31, 2026 (first audit year)<br>
+• Audit period: FY 2025-26 and every FY thereafter<br>
+• Sample coverage: Minimum 50% of workforce<br><br>
+<strong>Auditor Qualifications:</strong><br>
+• CA/CS with minimum 10 years experience<br>
+• Certificate in wage audit from ICAI/ICSAI (preferred)<br>
+• Registered with Labour Department (new requirement)<br>
+• No conflict of interest with employer/employees<br><br>
+<strong>Audit Report Deliverables:</strong><br>
+• Wage structure compliance certification<br>
+• PF/ESIC calculation accuracy statement<br>
+• Identified compliance gaps and remediation plan<br>
+• Employee sample verification results<br>
+• Recommendations for process improvements<br>
+• Signed auditor certificate (validity 1 year)<br><br>
+<strong>Employer Compliance Actions (Immediate):</strong><br>
+• Identify and appoint registered auditors by February 15, 2026<br>
+• Compile last 3 years payroll records and documentation<br>
+• Prepare wage structure documents and calculation sheets<br>
+• Gather PF/ESIC/Income Tax records and compliance certificates<br>
+• Conduct internal audit/review before formal audit<br>
+• Schedule external audit appointment by March 15<br><br>
+<strong>Documentation Required for Audit:</strong><br>
+• Payroll registers (last 36 months)<br>
+• Salary slips (sample of 50% employees)<br>
+• PF form 12A, 10, and annual return copies<br>
+• ESIC monthly returns and reconciliation statement<br>
+• Leave encashment and gratuity registers<br>
+• Bonus and incentive calculation documents<br>
+• Statutory deduction proof (TDS, professional tax, etc.)<br>
+• Employee agreements and offer letters<br><br>
+<strong>Common Audit Findings & Corrections:</strong><br>
+• Incorrect basic salary determination (impacts PF)<br>
+• DA component incorrectly excluded from PF<br>
+• Allowances calculation errors<br>
+• Bonus calculation not aligned with statutory minimum<br>
+• Leave encashment rate errors<br>
+• Gratuity calculation formula mistakes<br>
+• Missing statutory benefit provisions<br><br>
+<strong>Post-Audit Requirements:</strong><br>
+• File audit report with labour authority within 30 days of completion<br>
+• Address identified compliance gaps by May 31, 2026<br>
+• Notify employees of audit findings and corrective actions<br>
+• Prepare remediation plan for non-compliance areas<br>
+• Corrective wage adjustments (if required) effective April 1, 2026<br>
+• Back payment of any shortfalls with interest (if applicable)<br><br>
+<strong>Penalties for Non-Compliance:</strong><br>
+• No audit conducted: ₹1-2 lakh fine per month<br>
+• Audit findings not addressed: ₹2-5 lakh fine<br>
+• Incorrect wage payment: ₹3,000-10,000 per employee<br>
+• Continued non-compliance: ₹5-10 lakh fine + criminal prosecution<br><br>
+<strong>Audit Cost Indication:</strong><br>
+• 100-250 employees: ₹30,000-50,000 (professional audit)<br>
+• 250-500 employees: ₹50,000-1,00,000<br>
+• 500+ employees: ₹1,00,000-2,50,000<br><br>
+<strong>Official Source:</strong> Ministry of Labour <a href="https://labour.gov.in/wage-code-compliance" target="_blank" rel="noopener noreferrer">labour.gov.in</a></p>
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="news-disclaimer legal-disclaimer-enhanced">
+        <h4>
+          <i class="fas fa-shield-alt"></i> Legal Disclaimer & Verification Requirements
+        </h4>
+        <p class="mandatory">
+          <strong><i class="fas fa-exclamation-triangle"></i> MANDATORY VERIFICATION:</strong> All information presented on this News Wall is for REFERENCE PURPOSES ONLY and must be independently verified from official government sources before implementation.
+        </p>
+        <p>
+          <strong>No Legal Advice:</strong> This information does not constitute legal advice, regulatory guidance, or official compliance instructions. Organisations must consult qualified legal counsel and certified compliance professionals to understand applicability to their specific circumstances, industry, and jurisdiction.
+        </p>
+        <p>
+          <strong>Accuracy & Liability:</strong> While RMN strives to present accurate information, we make NO WARRANTIES regarding completeness, accuracy, or timeliness. RMN is NOT LIABLE for any actions taken based on information presented here. Users are SOLELY RESPONSIBLE for verifying all information with authoritative government sources.
+        </p>
+        <p>
+          <strong>Official Sources for Verification:</strong> Always verify updates directly from:
+          <br>• Ministry of Labour & Employment: <a href="https://labour.gov.in" target="_blank" rel="noopener">labour.gov.in</a>
+          <br>• EPFO: <a href="https://epfindia.gov.in" target="_blank" rel="noopener">epfindia.gov.in</a>
+          <br>• ESIC: <a href="https://esic.gov.in" target="_blank" rel="noopener">esic.gov.in</a>
+          <br>• Official Gazette of India: <a href="https://egazette.nic.in" target="_blank" rel="noopener">egazette.nic.in</a>
+          <br>• Relevant State Labour Department websites for jurisdiction-specific notifications
+        </p>
+        <p class="support-note">
+          <strong>Compliance Support:</strong> For verified compliance guidance specific to your organization, contact RMN for professional compliance assessment, advisory services, and implementation support. We work with qualified legal counsel to ensure accuracy and regulatory compliance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOVERNMENT RESOURCES SECTION -->
+  <section class="section light-bg">
+    <div class="container">
+      <h3><i class="fas fa-university"></i> Official Government Portals & Learning</h3>
+      <p class="section-intro">Direct links to Government of India and statutory portals for labour law, EPFO, ESIC, and occupational safety. No third-party or YouTube redirects.</p>
+
+      <!-- Ministry of Labour & Employment - Main Portal (Featured) -->
+      <div class="ministry-cta">
+        <div class="ministry-cta-bg"></div>
+        <div class="ministry-cta-content">
+          <h4 class="ministry-cta-title"><i class="fas fa-gavel"></i> Ministry of Labour & Employment - India</h4>
+          <p class="ministry-cta-text">
+            Official government portal for all labour law notifications, statutory circulars, compliance frameworks, minimum wages updates, EPFO/ESIC directives, and occupational safety guidelines. Your single authoritative source for India's labour legislation and compliance requirements.
+          </p>
+          <a href="https://www.labour.gov.in/" target="_blank" rel="noopener noreferrer" class="ministry-cta-link">
+            <i class="fas fa-external-link-alt"></i> Visit labour.gov.in
+          </a>
+        </div>
+      </div>
+
+      <div class="grid-2 resources-grid">
+        <!-- Card 1: Ministry of Labour & Employment -->
+        <div class="card resource-card-primary">
+          <h4><i class="fas fa-gavel resource-icon"></i> Ministry of Labour & Employment</h4>
+          <p><strong>Source:</strong> Official Government of India<br>
+          <strong>What you get:</strong> Labour law notifications, circulars, amendments, and compliance guidance.</p>
+          <a href="https://www.labour.gov.in/" target="_blank" rel="noopener noreferrer" class="btn-primary resource-link"><i class="fas fa-external-link-alt"></i> Visit Portal</a>
+        </div>
+
+        <!-- Card 2: EPFO Official Portal -->
+        <div class="card resource-card">
+          <h4><i class="fas fa-users-cog"></i> EPFO Official Portal</h4>
+          <p><strong>Source:</strong> Employees' Provident Fund Organisation<br>
+          <strong>What you get:</strong> EPF registration, member services, employer compliance, circulars, and statutory forms.</p>
+          <a href="https://www.epfindia.gov.in/site_en/index.php" target="_blank" rel="noopener noreferrer" class="btn-primary resource-link"><i class="fas fa-external-link-alt"></i> Visit Portal</a>
+        </div>
+
+        <!-- Card 3: ESIC Official Portal -->
+        <div class="card resource-card">
+          <h4><i class="fas fa-briefcase-medical"></i> ESIC Official Portal</h4>
+          <p><strong>Source:</strong> Employees' State Insurance Corporation<br>
+          <strong>What you get:</strong> ESIC registration, benefits claims, medical facilities, employer compliance, and coverage verification.</p>
+          <a href="https://esic.gov.in/" target="_blank" rel="noopener noreferrer" class="btn-primary resource-link"><i class="fas fa-external-link-alt"></i> Visit Portal</a>
+        </div>
+
+        <!-- Card 4: Laws of India Database -->
+        <div class="card resource-card">
+          <h4><i class="fas fa-book"></i> Laws of India Database</h4>
+          <p><strong>Source:</strong> Central Labour Commission<br>
+          <strong>What you get:</strong> Comprehensive database of all central and state labour laws, acts, rules, and amendments.</p>
+          <a href="https://clc.gov.in/clc/labour-law" target="_blank" rel="noopener noreferrer" class="btn-primary resource-link"><i class="fas fa-external-link-alt"></i> Visit Portal</a>
+        </div>
+
+        <!-- Card 5: State Labour Departments -->
+        <div class="card resource-card">
+          <h4><i class="fas fa-map-marked-alt"></i> State Labour Departments</h4>
+          <p><strong>Source:</strong> State Labour Department Portals (India)<br>
+          <strong>What you get:</strong> State-wise notifications, wage updates, rules, and jurisdiction-specific compliance circulars.</p>
+          <a href="https://labour.gov.in/" target="_blank" rel="noopener noreferrer" class="btn-primary resource-link"><i class="fas fa-external-link-alt"></i> Visit Official Directory</a>
+        </div>
+
+        <!-- Card 6: NATS Apprenticeship Portal -->
+        <div class="card resource-card">
+          <h4><i class="fas fa-graduation-cap"></i> NATS Apprenticeship Portal</h4>
+          <p><strong>Source:</strong> National Apprenticeship Training Scheme<br>
+          <strong>What you get:</strong> Registration, training modules, compliance, and apprenticeship certification.</p>
+          <a href="https://nats.education.gov.in/" target="_blank" rel="noopener noreferrer" class="btn-primary resource-link"><i class="fas fa-external-link-alt"></i> Visit Portal</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <section class="cta">
+    <div class="container">
+      <h3>Need Compliance Support?</h3>
+      <p class="cta-subtitle">Contact RMN to discuss how we can support your organisation's compliance requirements.</p>
+      <a href="contact.html" class="btn-secondary">Contact Us</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>RudraMinds Nexus</h4>
+        <p>Compliance Services & Governance Solutions</p>
+        <p>Phone: <a href="tel:+918128787074">+91 81287 87074</a></p>
+        <p>Email: <a href="mailto:info@rudramindsnexus.com">info@rudramindsnexus.com</a></p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="news.html">News Wall</a></li>
+          <li><a href="about.html">About RMN</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-use.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Rudra Minds Nexus Private Limited. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Page Transition Animation & VFX
+    document.addEventListener('DOMContentLoaded', function() {
+      
+      // ========== GOVERNMENT-STYLE WELCOME MODAL ==========
+      const welcomeModal = document.getElementById('welcomeModal');
+      const closeModalBtn = document.getElementById('closeModal');
+      
+      // Show modal on page load with delay
+      setTimeout(() => {
+        welcomeModal.classList.add('active');
+        document.body.style.overflow = 'hidden'; // Prevent scrolling when modal is open
+      }, 500);
+      
+      // Close modal when button is clicked
+      closeModalBtn.addEventListener('click', function() {
+        welcomeModal.classList.remove('active');
+        document.body.style.overflow = 'auto'; // Restore scrolling
+        
+        // Add fade out animation
+        welcomeModal.style.animation = 'fadeOut 0.3s ease';
+        setTimeout(() => {
+          welcomeModal.style.display = 'none';
+        }, 300);
+      });
+      
+      // Close modal when clicking outside the modal content
+      welcomeModal.addEventListener('click', function(e) {
+        if (e.target === welcomeModal) {
+          closeModalBtn.click();
+        }
+      });
+      
+      // Close modal with Escape key
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && welcomeModal.classList.contains('active')) {
+          closeModalBtn.click();
+        }
+      });
+      // ========== END WELCOME MODAL ==========
+
+      // Fade in on page load
+      document.body.style.opacity = '0';
+      setTimeout(() => {
+        document.body.style.transition = 'opacity 0.5s ease';
+        document.body.style.opacity = '1';
+      }, 50);
+
+      // Add click animation to all navigation links
+      const navLinks = document.querySelectorAll('a[href]:not([href^="#"])');
+      
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          // Skip if link is the current page
+          if (this.getAttribute('href') === window.location.pathname.split('/').pop() || 
+              (window.location.pathname.endsWith('/') && this.getAttribute('href') === 'index.html')) {
+            e.preventDefault();
+            return;
+          }
+          
+          // Add click ripple effect
+          this.classList.add('clicked');
+          
+          // Trigger page transition out
+          const href = this.getAttribute('href');
+          setTimeout(() => {
+            document.body.classList.add('page-transitioning');
+            setTimeout(() => {
+              window.location.href = href;
+            }, 300);
+          }, 0);
+        });
+      });
+
+      // News Category Filter + Search Functionality
+      const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+      const newsCards = Array.from(document.querySelectorAll('.news-card'));
+      const newsSearchInput = document.getElementById('newsSearchInput');
+      const newsSearchClear = document.getElementById('newsSearchClear');
+      const newsSearchResult = document.getElementById('newsSearchResult');
+      let activeCategory = 'all';
+
+      const getCardSearchText = (card) => {
+        const title = card.querySelector('h4')?.textContent || '';
+        const summary = card.querySelector('.news-summary')?.textContent || '';
+        const body = card.querySelector('.news-body')?.textContent || '';
+        return `${title} ${summary} ${body}`.toLowerCase();
+      };
+
+      const updateResultCount = (count, query) => {
+        if (!newsSearchResult) {
+          return;
+        }
+        if (!query) {
+          newsSearchResult.textContent = `${count} update(s) shown.`;
+          return;
+        }
+        newsSearchResult.textContent = `${count} result(s) for "${query}".`;
+      };
+
+      const applyFilter = (selectedCategory, searchQuery = '') => {
+        activeCategory = selectedCategory;
+        const query = searchQuery.trim().toLowerCase();
+        let visibleCount = 0;
+
+        filterBtns.forEach(b => {
+          const isActive = b.getAttribute('data-category') === selectedCategory;
+          b.classList.toggle('active', isActive);
+          b.setAttribute('aria-pressed', isActive);
+        });
+
+        newsCards.forEach((card, index) => {
+          const cardCategory = card.getAttribute('data-category');
+          const matchesCategory = selectedCategory === 'all' || cardCategory === selectedCategory;
+          const matchesSearch = !query || getCardSearchText(card).includes(query);
+          const shouldShow = matchesCategory && matchesSearch;
+          card.classList.toggle('hidden', !shouldShow);
+          
+          // Add staggered animation for visible cards
+          if (shouldShow) {
+            visibleCount += 1;
+            card.style.animation = `slideInUp 0.5s ease ${index * 0.1}s forwards`;
+          }
+        });
+
+        updateResultCount(visibleCount, searchQuery.trim());
+      };
+
+      if (filterBtns.length && newsCards.length) {
+        filterBtns.forEach(btn => {
+          btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const selectedCategory = this.getAttribute('data-category');
+            const query = newsSearchInput ? newsSearchInput.value : '';
+            applyFilter(selectedCategory, query);
+          });
+        });
+
+        if (newsSearchInput) {
+          newsSearchInput.addEventListener('input', function() {
+            applyFilter(activeCategory, this.value);
+          });
+        }
+
+        if (newsSearchClear) {
+          newsSearchClear.addEventListener('click', function() {
+            if (!newsSearchInput) {
+              return;
+            }
+            newsSearchInput.value = '';
+            applyFilter(activeCategory, '');
+            newsSearchInput.focus();
+          });
+        }
+
+        // Initialize filter on page load
+        applyFilter('all', '');
+      }
+
+      // Enhanced scroll reveal animations
+      const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+            }, index * 100);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.news-card, .section h3, .section-intro').forEach((el, index) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        el.style.transitionDelay = `${index * 0.05}s`;
+        observer.observe(el);
+      });
+
+      // News card hover effect
+      document.querySelectorAll('.news-card').forEach(card => {
+        card.addEventListener('mouseenter', function() {
+          this.style.transform = 'translateY(-8px) scale(1.01)';
+          this.style.boxShadow = '0 25px 50px rgba(31, 58, 77, 0.2)';
+        });
+        card.addEventListener('mouseleave', function() {
+          this.style.transform = 'translateY(0) scale(1)';
+          this.style.boxShadow = '';
+        });
+      });
+
+      // Filter button hover effect
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('mouseenter', function() {
+          if (!this.classList.contains('active')) {
+            this.style.transform = 'translateY(-2px)';
+          }
+        });
+        btn.addEventListener('mouseleave', function() {
+          this.style.transform = 'translateY(0)';
+        });
+      });
+
+    });
+  </script>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/918128787074" target="_blank" rel="noopener noreferrer" style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:24px; z-index:9999; box-shadow:0 4px 12px rgba(0,0,0,0.3); text-decoration:none; transition:all 0.3s ease;" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+</body>
+<script src="script.js"></script>
+<script src="menu.js"></script>
+</html>
